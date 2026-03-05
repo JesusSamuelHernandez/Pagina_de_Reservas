@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Servicios</title>
+    <style>
+        /* Contenedor principal */
+        .booking-wrapper {
+            width: 100%;
+            max-width: 1200px; /* Ancho máximo en PC */
+            margin: 0 auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+
+        /* Forzamos al iframe a ocupar todo el ancho disponible */
+        .booking-wrapper iframe {
+            width: 100% !important;
+            border: none;
+            display: block;
+        }
+
+        /* AJUSTES PARA CELULARES */
+        @media (max-width: 768px) {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            .booking-wrapper {
+                border-radius: 0; /* Quitamos bordes redondeados para ganar espacio */
+                box-shadow: none;
+            }
+            h2, p {
+                padding: 0 15px; /* Mantenemos el texto con margen, pero no el frame */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align: center; color: #333;"></h2>
+    <p style="text-align: center; color: #666;"></p>
+
+    <div class="booking-wrapper">
+        <iframe 
+            src='https://outlook.office.com/book/VentanilladeServicio_02@imssbienestar.gob.mx/?ismsaljsauthenabled' 
+            height='800' 
+            scrolling='yes'
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</body>
+</html>
